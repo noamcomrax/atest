@@ -1,0 +1,27 @@
+:host {
+    display: contents;
+    width: 100%;
+}
+
+img {
+    width: 100vw;
+    object-fit: cover;
+}
+
+.system-tracker {
+    width: 100%;
+    display: grid;
+    justify-content: space-between;
+    grid-template-columns: 59% 39%;
+}
+
+.banner {
+    position: relative;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}

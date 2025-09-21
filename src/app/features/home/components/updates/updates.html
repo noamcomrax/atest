@@ -1,0 +1,10 @@
+<div class="updates">
+    @for (update of updates; track update.id) {
+        <app-update
+            [title]="update.title"
+            [content]="update.content"
+            [status]="update.status"
+            [date]="update.date"
+        />
+    }
+</div>

@@ -1,0 +1,28 @@
+<div class="content-with-header">
+    <div class="header">
+        <div class="start-content">
+            <h3>{{ title() }}</h3>
+            @if (additionalTitle()) {
+                <h3 class="additional-title">{{ additionalTitle() }}</h3>
+            }
+        </div>
+        <div class="end-content">
+            <div class="tabs">
+                @for (tab of tabs(); track tab;) {
+                    <app-button
+                        [text]="tab"
+                        [style]="{
+                            width: '60px',
+                            backgroundColor: tab === currentTab() ? 'var(--blue-color)' : 'white',
+                            color: tab === currentTab() ? 'white' : 'var(--dark-grey-color)',
+                            borderRadius: '15px'
+                        }"
+                    />
+                }
+            </div>
+        </div>
+    </div>
+    <div class="content" [style]="contentStyle()">
+        <ng-content />
+    </div>
+</div>

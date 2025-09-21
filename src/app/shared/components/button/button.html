@@ -1,0 +1,9 @@
+<button [style]="style()">
+    @if (icon()) {
+        <app-icon [name]="icon()" [size]="iconSize()" [color]="iconColor()" />
+    }
+
+    @if (text()) {
+        {{ text() }}
+    }
+</button>

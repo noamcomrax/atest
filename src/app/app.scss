@@ -1,0 +1,18 @@
+:host {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+header {
+    z-index: 5;
+}
+
+main {
+    width: 100vw;
+    padding: 0 var(--layout-spacing);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}

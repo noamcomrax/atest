@@ -1,0 +1,66 @@
+:host {
+    display: contents;
+}
+
+.title {
+    font-weight: 500;
+    font-size: 24px;
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+
+    .content {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+
+        .line {
+            display: flex;
+            align-items: center;
+            gap: 70px;
+
+            h4 {
+                font-weight: 400;
+                font-size: 24px;
+            }
+
+            &:last-child {
+                h4 {
+                    font-size: 16px;
+                    text-decoration: underline;
+                }
+            }
+        }
+    }
+
+    .buttons {
+        display: flex;
+        align-items: center;
+        align-items: stretch;
+        font-size: 14px;
+        gap: 20px;
+    }
+
+    .facilities {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 50px;
+    
+        span {
+            display: flex;
+            align-items: center;
+            font-size: 16px;
+            font-weight: 400;
+            gap: 10px;
+            white-space: nowrap;
+        }
+    }
+    
+    .staff {
+        display: flex;
+        justify-content: space-between;
+    }
+}

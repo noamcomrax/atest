@@ -1,0 +1,9 @@
+<a
+    class="navigation-link"
+    [routerLink]="linkTo()"
+    routerLinkActive="active"
+    [routerLinkActiveOptions]="{ exact: true }"
+>
+    <app-icon [name]="iconName()" [size]="iconSize()" [color]="iconColor()" />
+    <span>{{ linkName() }}</span>
+</a>

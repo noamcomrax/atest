@@ -1,0 +1,8 @@
+@for (actionButton of actionButtons; track actionButton.actionName) {
+    <app-action-button
+        [actionName]="actionButton.actionName"
+        [actionDescription]="actionButton.actionDescription"
+        [actionColor]="actionButton.actionColor"
+        [icon]="actionButton.icon"
+    />
+}

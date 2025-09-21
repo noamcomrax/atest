@@ -1,0 +1,15 @@
+<app-chart
+    [points]="selectedMonth().points"
+    [labels]="selectedMonth().labels"
+    [color]="selectedMonth().color"
+/>
+<div class="summary">
+    @for (item of performanceCharts | keyvalue; track item.key) {
+        <div class="month" (click)="onClickMonth(item.key)">
+            <span [style]="{ color: selectedMonthKey() === item.key ? item.value.color : '' }">
+                {{ item.value.value | number }} kWh
+            </span>
+            <small>{{ item.value.text }}</small>
+        </div>
+    }
+</div>

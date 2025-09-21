@@ -1,0 +1,43 @@
+@use "../../../../styles.scss";
+
+:host {
+    display: contents;
+}
+
+.update {
+    @include styles.card-accent-line-status-indicator(10px, 100%, var(--update-color), 0 16px 16px 0);
+
+    width: 100%;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    background-color: white;
+    box-shadow: 0 8px 10.4px 0 rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+
+    & > *:not(:first-child) {
+        width: fit-content;
+        align-self: center;
+        justify-self: flex-end;
+    }
+
+    .content {
+        h3 {
+            font-size: 20px;
+            font-weight: 400;
+            white-space: nowrap;
+        }
+
+        p {
+            font-size: 16px;
+            font-weight: 300;
+        }
+    }
+
+    .status {
+        height: fit-content;
+        background-color: color-mix(in srgb, var(--update-color) 20%, transparent);
+        padding: 5px 20px;
+        border-radius: 50px;
+    }
+}

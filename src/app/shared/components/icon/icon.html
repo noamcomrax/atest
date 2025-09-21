@@ -1,0 +1,7 @@
+@if (name()) {
+    <mat-icon
+        class="mat-icon"
+        [svgIcon]="name()"
+        [style]="{ width: size() + 'px', height: size() + 'px', color: color() || 'var(--icon-color, currentColor)' }"
+    />
+}

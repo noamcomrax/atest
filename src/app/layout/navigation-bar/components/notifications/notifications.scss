@@ -1,0 +1,27 @@
+.notifications-button {
+    position: relative;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: var(--light-grey-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+    .notification-count {
+        width: 15px;
+        height: 15px;
+        border-radius: 50%;
+        background-color: #ff4757;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        top: -2px;
+        right: -2px;
+        border: 4px;
+        border-color: rgba($color: #ff4757, $alpha: .2);
+    }
+}

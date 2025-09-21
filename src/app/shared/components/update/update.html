@@ -1,0 +1,9 @@
+<div class="update" [style]="{ '--update-color': statusColors[status()] }">
+    <div class="content">
+        <h3>{{ title() }}</h3>
+        <p>{{ content() }}</p>
+    </div>
+    <span class="status" [style]="{ visibility: status() ? 'visible' : 'hidden' }">{{ status() }}</span>
+    <span>{{ date() | date: 'dd.MM.yyyy' }}</span>
+    <app-button text="צפייה" [style]="{ width: '80px', backgroundColor: 'var(--light-blue-color)' }" />
+</div>

@@ -1,0 +1,27 @@
+<div class="staff-contact">
+    <img [src]="image()" alt="">
+    <div class="content">
+        <h3>{{ name() }}</h3>
+        <p>{{ role() }}</p>
+    </div>
+    <div class="buttons">
+        <app-button
+            icon="envelope"
+            iconColor="var(--blue-color)"
+            [iconSize]="15"
+            [style]="{
+                backgroundColor: 'white', 
+                border: '1px solid var(--blue-color)',
+                padding: '9px 12px'
+            }"
+        />
+        <app-button
+            icon="phone"
+            [iconSize]="15"
+            iconColor="white"
+            [style]="{
+                padding: '10px 12px'
+            }"
+        />
+    </div>
+</div>

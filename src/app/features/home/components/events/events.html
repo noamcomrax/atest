@@ -1,0 +1,7 @@
+<app-content-with-header title="אירועים קרובים" [additionalTitle]="`${events.length} אירועים מתוכננים`">
+    <app-carousel>
+        @for (event of events; track event.id) {
+            <app-event #item />
+        }
+    </app-carousel>
+</app-content-with-header>

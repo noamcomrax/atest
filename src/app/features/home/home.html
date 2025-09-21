@@ -1,0 +1,22 @@
+<div class="page home">
+    <div class="banner">
+        <img src="assets/images/home-banner.png" alt="banner">
+        <app-banner-badge />
+    </div>
+    <div class="actions">
+        <app-action-buttons />
+    </div>
+    <div class="system-tracker">
+        <app-content-with-header title="עדכונים אחרונים" additionalTitle="לכל ההודעות">
+            <app-updates />
+        </app-content-with-header>
+        <app-content-with-header
+            title="ביצועים סביבתיים" 
+            [tabs]="['חשמל', 'מיזוג', 'מים']"
+            [contentStyle]="{ display: 'flex', alignItems: 'flex-end' }" 
+        >
+            <app-performance-chart />
+        </app-content-with-header>
+    </div>
+    <app-events />
+</div>

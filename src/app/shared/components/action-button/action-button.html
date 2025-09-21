@@ -1,0 +1,7 @@
+<div class="action-button" [style]="{ '--action-color': actionColor() }">
+    <h3>{{ actionName() }}</h3>
+    <p>{{ actionDescription() }}</p>
+    <span class="icon">
+        <app-icon [name]="icon()" [size]="20" [color]="actionColor()" />
+    </span>
+</div>

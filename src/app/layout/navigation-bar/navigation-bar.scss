@@ -1,0 +1,25 @@
+.navigation-bar {
+    width: 100vw;
+    height: 75px;
+    padding: 0 55px;
+    background: white;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.03);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    
+    .navigation-links {
+        height: 100%;
+        display: flex;
+        justify-content: space-between;
+        gap: 50px;
+    }
+
+    .end-content {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+}

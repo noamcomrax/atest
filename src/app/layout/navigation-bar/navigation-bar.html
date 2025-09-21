@@ -1,0 +1,18 @@
+<nav class="navigation-bar">
+    <app-logo />
+    <div class="navigation-links">
+        @for (item of navItems; track item.linkTo) {
+            <app-navigation-link
+                [linkName]="item.linkName"
+                [linkTo]="item.linkTo"
+                [iconName]="item.iconName"
+                [iconSize]="16"
+                iconColor="var(--blue-color)"
+            />
+        }
+    </div>
+    <div class="end-content">
+        <app-notifications />
+        <app-profile-menu />
+    </div>
+</nav>

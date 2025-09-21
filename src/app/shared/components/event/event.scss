@@ -1,0 +1,51 @@
+:host {
+    display: contents;
+}
+
+.event {
+    width: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 14px;
+    border: 1px solid #DADFE7;;
+    
+    img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        border-radius: 14px 14px 0 0;
+    }
+
+    .content {
+        width: 100%;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        background-color: var(--light-grey-color);
+        border-radius: 0 0 14px 14px;
+        gap: 20px;
+
+        h3 {
+            font-size: 28px;
+            font-weight: 400;
+        }
+
+        p {
+            font-size: 18px;
+            font-weight: 300;
+        }
+
+        &::ng-deep app-button {
+            align-self: flex-end;
+            
+            button {
+                padding-inline: 25px;
+                background-color: #D0ECFF;
+                font-size: 14px;
+                font-weight: 400;
+            }
+        }
+    }
+}

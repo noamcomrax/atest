@@ -1,0 +1,16 @@
+.logo-wrapper {
+    display: flex;
+    justify-content: center;
+    white-space: nowrap;
+    gap: 15px;
+    
+    span h4 {
+        font-size: 22px;
+        font-weight: 500;
+    }
+    
+    span p {
+        font-size: 18px;
+        font-weight: 400;
+    }
+}

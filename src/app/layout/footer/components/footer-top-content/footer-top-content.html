@@ -1,0 +1,81 @@
+<div class="section">
+    <h3 class="title">עזריאלי פארק העסקים חולון</h3>
+    <div class="content">
+        <div class="line">
+            <app-icon name="locationpin" [size]="22" color="var(--bluish-grey-color)" />
+            <h4>הרוקחים 26 חולון</h4>
+        </div>
+        <div class="line">
+            <app-icon name="phone" [size]="22" color="var(--bluish-grey-color)" />
+            <h4>972-3-777-1234</h4>
+        </div>
+        <div class="line">
+            <app-icon name="envelope" [size]="22" color="var(--bluish-grey-color)" />
+            <h4>tenant@azrieli-holon.co.il</h4>
+        </div>
+    </div>
+    <div class="buttons">
+        <app-button
+            text="הודעה"
+            icon="envelope"
+            [style]="{ width: '180px', background: 'white', border: '1px solid var(--blue-color)',
+            color: 'var(--blue-color)' }"
+        />
+        <app-button
+            text="שיחה"
+            icon="phone"
+            [style]="{ width: '180px', color: 'white' }"
+        />
+    </div>
+</div>
+<app-vertical-line-rule />
+<div class="section">
+    <h3 class="title">מתקני הנכס</h3>
+    <div class="facilities">
+        <span>
+            <app-icon name="weight" [size]="16" color="var(--bluish-grey-color)" />
+            חדר כושר
+        </span>
+        <span>
+            <app-icon name="accessibility" [size]="16" color="var(--bluish-grey-color)" />
+            נגישות מלאה
+        </span>
+        <span>
+            <app-icon name="car" [size]="16" color="var(--bluish-grey-color)" />
+            חניון
+        </span>
+        <span>
+            <app-icon name="shield" [size]="16" color="var(--bluish-grey-color)" />
+            24/7
+        </span>
+        <span>
+            <app-icon name="building" [size]="16" color="var(--bluish-grey-color)" />
+            לובי וקבלה
+        </span>
+        <span>
+            <app-icon name="coffee" [size]="16" color="var(--bluish-grey-color)" />
+            קפיטריה
+        </span>
+        <span>
+            <app-icon name="bicycle" [size]="16" color="var(--bluish-grey-color)" />
+            חדר אופניים
+        </span>
+        <span>
+            <app-icon name="people" [size]="16" color="var(--bluish-grey-color)" />
+            חדרי ישיבות
+        </span>
+        <span>
+            <app-icon name="cable" [size]="16" color="var(--bluish-grey-color)" />
+            עמדת טעינה
+        </span>
+    </div>
+</div>
+<app-vertical-line-rule />
+<div class="section">
+    <h3 class="title">צוות הנכס לשירותכם</h3>
+    <div class="staff">
+        <app-staff-contact image="assets/images/staff/1.jpg" name="ירון ספיר" role="מנכ״ל הנכס" />
+        <app-staff-contact image="assets/images/staff/2.jpg" name="ענת ברקן " role="מנכ״ל הנכס" />
+        <app-staff-contact image="assets/images/staff/3.jpg" name="ירון ספיר" role="מנכ״ל הנכס" />
+    </div>
+</div>

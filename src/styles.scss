@@ -1,1 +1,83 @@
 /* You can add global styles to this file, and also import other style files */
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+    direction: rtl;
+    background-color: var(--light-grey-color);
+}
+
+body, button, input, textarea {
+    font-family: 'FbSpoiler', sans-serif;
+}
+
+:root {
+    --blue-color: #00599c;
+    --light-blue-color: #e6f1f9;
+    --dark-grey-color: #1d2530;
+    --light-grey-color: #f6f6f6;
+    --bluish-grey-color: #64748b;
+    --green-color: #0fc05f;
+    --yellow-color: #fec00f;
+    --red-color: #c00f18;
+    --layout-spacing: 80px;
+}
+
+.page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+}
+
+@mixin card-accent-line-status-indicator($width, $height, $color, $borderRadius) {
+    position: relative;
+
+    &::before {
+        content: '';
+        width: $width;
+        height: $height;
+        position: absolute;
+        top: 0;
+        right: 0;
+        background-color: $color;
+        border-radius: $borderRadius;
+    }
+}
+
+@font-face {
+    font-family: 'FbSpoiler';
+    src: url('assets/fonts/FbSpoiler-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'FbSpoiler';
+    src: url('assets/fonts/FbSpoiler-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'FbSpoiler';
+    src: url('assets/fonts/FbSpoiler-Bold.ttf') format('truetype');
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'FbSpoiler';
+    src: url('assets/fonts/FbSpoiler-Black.ttf') format('truetype');
+    font-weight: 600;
+    font-display: swap;
+}

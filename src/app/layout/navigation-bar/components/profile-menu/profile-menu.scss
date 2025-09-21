@@ -1,0 +1,35 @@
+.profile-menu {
+    padding: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--light-grey-color);
+    border-radius: 50px;
+    white-space: nowrap;
+    gap: 10px;
+    cursor: pointer;
+
+    .content {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        color: #6d5c5c;
+        gap: 5px;
+
+        h4 {
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        p {
+            font-size: 10px;
+            font-weight: 400;
+        }
+    }
+
+    span {
+        padding: 0 10px;
+        font-size: 10px;
+        font-weight: 400;
+    }
+}

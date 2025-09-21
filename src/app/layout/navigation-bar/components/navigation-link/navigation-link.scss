@@ -1,0 +1,22 @@
+.navigation-link {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 400;
+    gap: 10px;
+    color: var(--dark-grey-color);
+    white-space: nowrap;
+}
+
+.navigation-link.active {
+    padding: 0 40px;
+    background-color: var(--blue-color);
+    color: white;
+
+    ::ng-deep .mat-icon {
+        color: white !important;
+    }
+}

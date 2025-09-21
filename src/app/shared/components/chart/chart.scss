@@ -1,0 +1,12 @@
+.chart-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  canvas {
+    width: 100% !important;
+    height: auto !important;
+  }
+}
